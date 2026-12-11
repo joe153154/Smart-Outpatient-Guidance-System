@@ -1,0 +1,9 @@
+# Install PyTorch with CUDA from https://pytorch.org first if you have an NVIDIA GPU.
+torch>=2.1
+transformers>=4.41
+accelerate>=0.30
+librosa>=0.10
+flask>=3.0
+line-bot-sdk>=3.11
+openai>=1.30
+python-dotenv>=1.0

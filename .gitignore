@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Model weights (too large for git)
+audio_model_mix/
+text_model/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Audio files
+static/
+*.wav
+*.m4a
