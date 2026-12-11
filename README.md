@@ -1,4 +1,4 @@
-[# Smart-Outpatient-Guidance-SystemSmart Outpatient Guidance System
+# Smart-Outpatient-Guidance-SystemSmart Outpatient Guidance System
 
 中文摘要：一個 LINE 語音門診導引機器人。病患用 LINE 傳語音描述症狀，系統以微調過的 Whisper 將國語語音轉成文字，再由大型語言模型（GPT-4o 或本地部署的 LLM）逐步詢問病況，最後建議應該掛哪一科門診。本專案為國立高雄科技大學電機工程系碩士論文的實作。
 
